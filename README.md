@@ -34,7 +34,7 @@ https://github.com/RoiSoleil/dbeaver-pev2/raw/update-site/latest/
 
 # Build
 
-Requires JDK 21 and Maven 3.9.11 (Maven 3.9.12 has a regression with Tycho).
+Requires JDK 25 and Maven 3.9.11 (Maven 3.9.12 has a regression with Tycho).
 
 ```bash
 mvn clean install   # update site in update-site/org.eclipse.dbeaver-pev2/target/repository
