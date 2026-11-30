@@ -70,6 +70,7 @@
 					<target>
 						<file>${target.file}</file>
 					</target>
+					<resolveWithExecutionEnvironmentConstraints>false</resolveWithExecutionEnvironmentConstraints>
 					<environments>
 						<environment>
 							<os>win32</os>

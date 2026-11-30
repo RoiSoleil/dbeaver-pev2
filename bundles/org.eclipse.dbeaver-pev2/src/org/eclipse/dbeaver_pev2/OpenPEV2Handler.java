@@ -43,10 +43,8 @@ public class OpenPEV2Handler extends AbstractHandler {
       boolean analyze = !"false".equalsIgnoreCase(executionEvent.getParameter(ANALYZE_PARAMETER));
       String options = analyze ? "ANALYZE, COSTS, VERBOSE, BUFFERS, FORMAT JSON" : "COSTS, VERBOSE, FORMAT JSON";
       String text = "EXPLAIN (" + options + ") " + scriptElement.getText();
-      originalSqlQuery.setText(text);
-      originalSqlQuery.setOriginalText(text);
-      SQLQuery sqlQuery = new SQLQuery(scriptElement.getDataSource(), originalSqlQuery.getOriginalText(), originalSqlQuery);
-      sqlQuery.setLength(originalSqlQuery.getOriginalText().length());
+      SQLQuery sqlQuery = new SQLQuery(scriptElement.getDataSource(), text, originalSqlQuery, false);
+      sqlQuery.setLength(text.length());
       parseQueryParameters(editor, sqlQuery);
       editor.processQueries(List.of(sqlQuery), false, false, false, true, new SQLQueryListener() {
         @Override
