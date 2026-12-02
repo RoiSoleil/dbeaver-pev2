@@ -1,5 +1,9 @@
 # DBeaver PEV2 : the PostgreSQL explain plans of DBeaver in PEV2
 
+<!-- bmc-badge:start -->
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/heliosgillr)
+<!-- bmc-badge:end -->
+
 [![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/RoiSoleil/dbeaver-pev2/build.yml)](https://github.com/RoiSoleil/dbeaver-pev2/actions/workflows/build.yml)
 [![codecov](https://codecov.io/gh/RoiSoleil/dbeaver-pev2/branch/main/graph/badge.svg)](https://codecov.io/gh/RoiSoleil/dbeaver-pev2)
 [![GitHub](https://img.shields.io/github/license/RoiSoleil/dbeaver-pev2)](LICENSE)
